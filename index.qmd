@@ -1,0 +1,28 @@
+---
+about:
+  template: trestles
+  image: ./bharadwaj_profile.jpeg
+  image-width: 14em
+  image-shape: rounded
+  id: hero-heading
+  links:
+    - icon: linkedin
+      href: https://www.linkedin.com/in/bharadwaj-rallabhandi/
+    - icon: github
+      href: https://github.com/bharadwajr567
+toc: true
+format: 
+    html: 
+        page-layout: full
+        css: styles.css
+---
+::: {#hero-heading}
+<div class="h1">Hey, I'm happy you're here</div>
+
+I am Bharadwaj I work as a Senior Staff engineer at [Illumio](https://www.illumio.com) . My interests include making the current systems (a mix of CPU and GPUs) work reliably and building infrastructure that can accomodate heavy load without sacrificing latency
+
+Besides systems engineering and kubernetes, my interests include bikes and Badmintion. When I am not tinkering on my bikes and building infrastructure, I contribute to OSS like Bazel and kafka. You can find my github profile [here] (https://github.com/bharadwajr567)
+
+Get in touch by [sending me a note](/contact.qmd)!
+
+:::

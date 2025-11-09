@@ -1,0 +1,51 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Bharadwaj R",
+    "section": "",
+    "text": "Hey, I’m happy you’re here\n\nI am Bharadwaj I work as a Senior Staff engineer at Illumio . My interests include making the current systems (a mix of CPU and GPUs) work reliably and building infrastructure that can accomodate heavy load without sacrificing latency\nBesides systems engineering and kubernetes, my interests include bikes and Badmintion. When I am not tinkering on my bikes and building infrastructure, I contribute to OSS like Bazel and kafka. You can find my github profile [here] (https://github.com/bharadwajr567)\nGet in touch by sending me a note!"
+  },
+  {
+    "objectID": "index.html#experience",
+    "href": "index.html#experience",
+    "title": "Bharadwaj R",
+    "section": "",
+    "text": "Sunnyvale · Oct 2022 – Present (3 yrs 2 mos)\nSkills: Public Cloud · Microsoft Azure · Communication · Technical Design · Product Strategy · Load Testing · OOP · Manageability · Kubernetes · Product Road Mapping · Engineering Management · Release Management · AWS · Team Leadership · Site Reliability Engineering · DevOps\n\n\n\n\n\n\nSan Francisco Bay Area · Jun 2022 – Sep 2022 (4 mos)\nSkills: Public Cloud · GCP · Technical Design · Product Strategy · Load Testing · OOP · Manageability · Product Road Mapping · Engineering Management · Release Management\n\n\n\n\n\n\nRemote · Jun 2021 – Apr 2022 (11 mos)\nSkills: Public Cloud · GCP · Technical Design · Product Strategy · Load Testing · OOP · Manageability · Product Road Mapping · Engineering Management · Release Management\n\n\n\n\n\n\nSan Francisco Bay Area · Oct 2019 – Jun 2021 (1 yr 9 mos)\nSkills: Public Cloud · GCP · Communication · Product Strategy · Load Testing · OOP · Manageability · Product Road Mapping · Engineering Management · Release Management\n\n\n\n\n\n\nMenlo Park · Aug 2018 – Oct 2019 (1 yr 3 mos)\nSkills: Load Testing · OOP · Manageability · Product Road Mapping · Release Management\n\n\n\n\n\n\nSan Diego County, CA · Aug 2016 – Aug 2018 (2 yrs 1 mo)\nSkills: Public Cloud · Load Testing · OOP · Manageability · Product Road Mapping · Release Management\n\n\n\n\n\n\nSan Diego County, CA · May 2015 – Aug 2016 (1 yr 4 mos)\nSkills: Public Cloud · OOP · Manageability\n\n\n\n\n\n\nMar 2014 – Apr 2015 (1 yr 2 mos)\nSkills: Public Cloud · OOP · Manageability\n\n\n\n\n\n\nGreater Hyderabad Area · May 2010 – Dec 2013 (3 yrs 8 mos)\nSkills: Public Cloud · OOP · Manageability"
+  },
+  {
+    "objectID": "index.html#summary",
+    "href": "index.html#summary",
+    "title": "Bharadwaj R",
+    "section": "Summary",
+    "text": "Summary\nExperienced engineer with a strong background in DevOps, Site Reliability, and Cloud Infrastructure across major tech firms including Illumio, Kraken, Citadel, and Facebook. Skilled in designing scalable systems, automation, and product strategy — with hands-on expertise in AWS, Azure, GCP, Kubernetes, and distributed systems reliability."
+  },
+  {
+    "objectID": "index.html#contact",
+    "href": "index.html#contact",
+    "title": "Bharadwaj R",
+    "section": "Contact",
+    "text": "Contact\n📧 you@example.com\n💼 LinkedIn\n🐙 GitHub"
+  },
+  {
+    "objectID": "index.html#experience-1",
+    "href": "index.html#experience-1",
+    "title": "Bharadwaj R",
+    "section": "Experience",
+    "text": "Experience\n\n{tbl-colwidths=“[40,60]”} ### Sr. Staff Engineer — Illumio * Sunnyvale · Oct 2022 – Present (3 yrs 2 mos)*\nSkills: Public Cloud · Microsoft Azure · Communication · Technical Design · Product Strategy · Load Testing · OOP · Manageability · Kubernetes · Product Road Mapping · Engineering Management · Release Management · AWS · Team Leadership · Site Reliability Engineering · DevOps\n\n\n[Senior Staff Engineer - Illumio]\nAn overview of training deep learning models in PyTorch, particularly focusing on Distributed Data Parallelism (DDP) for distributed training across multiple GPUs or machines. It discusses the setup and usage of DDP, as well as introduces 🤗 Accelerate, a library that simplifies distributed training with minimal code changes. Additionally, the article briefly covers the use of the 🤗 Trainer API, which abstracts training details for even easier distributed training.\n\n\nMethods for Automating Learning Rate Finders (March 2021)\nAddressing the challenges of manually selecting learning rates for deep learning models and presents automated methods for finding optimal learning rates. The methods, including Leslie Smith’s approach and those developed by Novetta and ESRI, are compared across various datasets and domains, such as computer vision classification, semantic segmentation, tabular classification, and natural language processing.\n\n\nlib2nbdev (June 2021)\nNbdev, originating from fast.ai, simplifies the software engineering process by centralizing code, documentation, and tests in Jupyter Notebooks, enhancing project readability and testing while streamlining development-to-production pipelines. It offers auto-generated documentation, release generators, multiprocessing for testing, and GitHub Actions integration, and Novetta’s open-source tool, lib2nbdev, facilitates the conversion of existing Python projects into nbdev libraries, saving substantial time and effort.\n\n\n\n\n\nStaff DevOps Engineer — Kraken Digital Asset Exchange\nSan Francisco Bay Area · Jun 2022 – Sep 2022 (4 mos)\nSkills: Public Cloud · GCP · Technical Design · Product Strategy · Load Testing · OOP · Manageability · Product Road Mapping · Engineering Management · Release Management\n\n\n\nSr. Site Reliability Engineer — Fast\nRemote · Jun 2021 – Apr 2022 (11 mos)\nSkills: Public Cloud · GCP · Technical Design · Product Strategy · Load Testing · OOP · Manageability · Product Road Mapping · Engineering Management · Release Management\n\n\n\nSr. DevOps Engineer — Citadel\nSan Francisco Bay Area · Oct 2019 – Jun 2021 (1 yr 9 mos)\nSkills: Public Cloud · GCP · Communication · Product Strategy · Load Testing · OOP · Manageability · Product Road Mapping · Engineering Management · Release Management\n\n\n\nSr. Automation Engineer — Facebook\nMenlo Park · Aug 2018 – Oct 2019 (1 yr 3 mos)\nSkills: Load Testing · OOP · Manageability · Product Road Mapping · Release Management\n\n\n\nSystems Engineer — Qualcomm\nSan Diego County, CA · Aug 2016 – Aug 2018 (2 yrs 1 mo)\nSkills: Public Cloud · Load Testing · OOP · Manageability · Product Road Mapping · Release Management\n\n\n\nSoftware Engineer — Intel Corporation\nSan Diego County, CA · May 2015 – Aug 2016 (1 yr 4 mos)\nSkills: Public Cloud · OOP · Manageability\n\n\n\nSoftware Engineer Intern — State of Illinois\nMar 2014 – Apr 2015 (1 yr 2 mos)\nSkills: Public Cloud · OOP · Manageability\n\n\n\nSoftware Developer — Oracle India Pvt. Ltd\nGreater Hyderabad Area · May 2010 – Dec 2013 (3 yrs 8 mos)\nSkills: Public Cloud · OOP · Manageability"
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Bharadwaj R",
+    "section": "",
+    "text": "I’m an experienced DevOps and Site Reliability Engineering (SRE) Lead with a proven record of building, scaling, and securing production infrastructure across diverse domains including e-commerce, cybersecurity, platform engineering, and product development.\nI bring deep technical expertise in CI/CD, cloud infrastructure, observability, and automation, with hands-on experience in Jenkins, Buildkite, Bazel, Docker, Kubernetes, AWS, ELK, Prometheus, Grafana, Helm, Istio, Envoy, and microservices orchestration. I have also led initiatives in Android build systems and release engineering, ensuring reliable and high-velocity delivery pipelines.\nA strong engineering professional with a Master’s degree in Computer Science from the University of Illinois, I combine leadership, technical depth, and strategic thinking to drive operational excellence and innovation in modern cloud-native environments."
+  }
+]

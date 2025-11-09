@@ -1,0 +1,29 @@
+project:
+  type: website
+
+website:
+  title: "Bharadwaj R"
+  navbar:
+    left:
+      - href: index.qmd
+        text: About
+    right: 
+      - icon: linkedin
+        href: https://www.linkedin.com/in/bharadwaj-rallabhandi/
+      - icon: github
+        href: https://github.com/bharadwajr567
+
+format:
+  html:
+    theme:
+      light: flatly
+      dark: darkly
+    css: styles.css
+    toc: true
+    toc-location: right
+    toc-depth: 3
+    anchor-sections: false
+    smooth-scroll: true
+
+
+
