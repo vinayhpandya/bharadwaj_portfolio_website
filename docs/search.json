@@ -1,0 +1,16 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Bharadwaj R",
+    "section": "",
+    "text": "Hey, I’m happy you’re here\n\nI am Bharadwaj I work as a Senior Staff engineer at Illumio . My interests include making the current systems (a mix of CPU and GPUs) work reliably and building infrastructure that can accomodate heavy load without sacrificing latency\nBesides systems engineering and kubernetes, my interests include bikes and Badmintion. When I am not tinkering on my bikes and building infrastructure, I contribute to OSS like Bazel and kafka. You can find my github profile [here] (https://github.com/bharadwajr567)\nGet in touch by sending me a note!"
+  }
+]

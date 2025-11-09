@@ -1,0 +1,6 @@
+.rounded-image {
+    border-radius: 50%;        /* Circular if square image */
+    object-fit: cover;         /* Ensures proper cropping */
+    display: block;            /* Prevents inline spacing issues */
+    margin: 0 auto;            /* Centers the image */
+  }
